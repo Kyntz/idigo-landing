@@ -2,7 +2,8 @@
 module.exports = {
   content: [
     "./public/**/*.php",    
-    "./includes/**/*.php", 
+    "./includes/**/*.php",
+    "./public/*.php", 
   ],
   theme: {
     extend: {},
